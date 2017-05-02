@@ -34,7 +34,7 @@ Calculates x and y axis and set all data
 Adds vectorial force to the object
 ### void MakeCollision(Collision * collision)
 Makes collision with **collision->a** and **collision->b**
-void Move(Object * _ref_object)
+### void Move(Object * _ref_object)
 Calculates movement with acceleration,velocity,mass,force,friction
 ### Object * NewObject()
 Creates and memory new Object
